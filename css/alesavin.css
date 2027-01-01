@@ -27,12 +27,6 @@ body {
   }
 }
 
-@media (max-width: 420px) {
-  .hero {
-    grid-template-columns: 1fr;
-  }
-}
-
 a {
   color: #337ab7;
 }
@@ -84,11 +78,6 @@ hr {
   letter-spacing: -0.02em;
   line-height: 1.15;
   margin: 0;
-}
-
-.hero h1 a {
-  color: #222;
-  text-decoration: none;
 }
 
 .hero h1 .x {
@@ -159,4 +148,12 @@ hr {
   color: #999;
   text-align: center;
   padding-bottom: 20px;
+}
+
+/* --- Small screens (keep last so it overrides the rules above) --- */
+
+@media (max-width: 420px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
 }
